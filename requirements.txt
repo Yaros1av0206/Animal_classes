@@ -1,0 +1,7 @@
+torch
+torchvision
+torchaudio     # PyTorch libraries
+timm
+matplotlib
+numpy
+pandas
